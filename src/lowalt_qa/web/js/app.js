@@ -1,5 +1,5 @@
 import { fetchHealth, updateLlmConfig } from './api.js';
-import { initQaView, prefillQuestionAndFocus } from './view-qa.js?v=20261207';
+import { initQaView, prefillQuestionAndFocus } from './view-qa.js?v=20261207b';
 import { initToolsView } from './view-tools.js';
 import { loadEvalView } from './view-eval.js';
 

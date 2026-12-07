@@ -1,5 +1,5 @@
 import { askQuestion, compareModes } from './api.js';
-import { highlightRelevantSnippet } from './highlight.js?v=20261207';
+import { highlightRelevantSnippet } from './highlight.js?v=20261207b';
 import { buildCitationMap, escapeHtml, renderSafeMarkdown } from './markdown.js';
 
 const STORAGE_KEY = 'lowalt_qa_sessions_v2';
@@ -103,6 +103,13 @@ const qaState = {
 };
 
 const $ = (id) => document.getElementById(id);
+
+function setRefDrawerOpen(isOpen) {
+  const drawer = $('refDrawer');
+  const layout = document.querySelector('.chat-layout');
+  if (drawer) drawer.classList.toggle('open', Boolean(isOpen));
+  if (layout) layout.classList.toggle('drawer-open', Boolean(isOpen));
+}
 
 function loadSessions() {
   try {
@@ -434,7 +441,7 @@ function openRefDrawerForEvidence(evidenceList, focusId = null, { query = '', an
     `;
   }).join('') || '<div style="font-size:13px;color:var(--text-muted);">当前回答未关联参考资料。</div>');
 
-  $('refDrawer').classList.add('open');
+  setRefDrawerOpen(true);
   if (focusId) {
     const target = document.getElementById('ref-item-' + focusId);
     if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -456,7 +463,7 @@ function renderHistoryRail() {
   el.querySelectorAll('.history-item').forEach((btn) => {
     btn.addEventListener('click', () => {
       qaState.activeSessionId = btn.dataset.sid;
-      $('refDrawer').classList.remove('open');
+      setRefDrawerOpen(false);
       renderQaView();
     });
   });
@@ -470,6 +477,7 @@ function renderQaView() {
 
   if (!sess || (!sess.turns.length && !qaState.busy)) {
     openRefBtn.hidden = true;
+    setRefDrawerOpen(false);
     inner.innerHTML = `
       <div class="welcome-box">
         <h1>低空飞行器设计助手</h1>
@@ -700,13 +708,13 @@ export function initQaView({ getProvider }) {
     const sess = createEmptySession();
     qaState.sessions.unshift(sess);
     qaState.activeSessionId = sess.id;
-    $('refDrawer').classList.remove('open');
+    setRefDrawerOpen(false);
     saveSessions();
     renderQaView();
   });
 
   $('closeRefBtn').addEventListener('click', () => {
-    $('refDrawer').classList.remove('open');
+    setRefDrawerOpen(false);
   });
 
   $('openRefBtn').addEventListener('click', () => {
