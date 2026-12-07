@@ -20,6 +20,10 @@
   --danger: #b91c1c;
   --danger-soft: #fee8e8;
 
+  /* 参考依据强相关原文高亮 */
+  --ref-hl-bg: #fef08a;
+  --ref-hl-fg: #1c1917;
+
   /* 中文白话权威等级配色 */
   --auth-law-fg: #991b1b; --auth-law-bg: #fef2f2; --auth-law-bd: #fca5a5;
   --auth-gb-fg: #9a3412; --auth-gb-bg: #fff7ed; --auth-gb-bd: #fdba74;
@@ -54,6 +58,10 @@ html[data-theme="dark"] {
   --warn-soft: rgba(245, 158, 11, 0.15);
   --danger: #f87171;
   --danger-soft: rgba(248, 113, 113, 0.15);
+
+  /* 参考依据强相关原文高亮（暗色护眼暖黄） */
+  --ref-hl-bg: rgba(250, 204, 21, 0.28);
+  --ref-hl-fg: #fef9c3;
 
   --auth-law-fg: #fca5a5; --auth-law-bg: rgba(185, 28, 28, 0.22); --auth-law-bd: rgba(248, 113, 113, 0.4);
   --auth-gb-fg: #fdba74; --auth-gb-bg: rgba(154, 52, 18, 0.22); --auth-gb-bd: rgba(251, 146, 60, 0.4);

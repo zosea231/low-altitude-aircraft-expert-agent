@@ -1,4 +1,5 @@
 import { askQuestion, compareModes } from './api.js';
+import { highlightRelevantSnippet } from './highlight.js?v=20261207';
 import { buildCitationMap, escapeHtml, renderSafeMarkdown } from './markdown.js';
 
 const STORAGE_KEY = 'lowalt_qa_sessions_v2';
@@ -389,7 +390,7 @@ function renderSingleAnswerBlock(res, turnKey, headerLabel = '') {
   `;
 }
 
-function openRefDrawerForEvidence(evidenceList, focusId = null) {
+function openRefDrawerForEvidence(evidenceList, focusId = null, { query = '', answer = '' } = {}) {
   const items = Array.isArray(evidenceList) ? evidenceList : [];
   const hasMandatory = items.some((e) => e.authority_tier === 'T1_mandatory_law_reg' || e.authority_tier === 'T2_airworthiness_sc_mandatory_gb');
   const hasRefOnly = items.some((e) => e.authority_tier === 'T5_ungranted_patent_competition_community');
@@ -407,6 +408,11 @@ function openRefDrawerForEvidence(evidenceList, focusId = null) {
     const isHit = focusId && ev.id === focusId;
     const url = String(ev.source_url || '');
     const clickableUrl = /^https?:\/\//i.test(url) ? `<a class="ref-card-link" href="${escapeHtml(url)}" target="_blank" rel="noopener">查看原始发布网页 ↗</a>` : '';
+    const snippetHtml = highlightRelevantSnippet(ev.text || '', {
+      query,
+      answer,
+      matchedSubquery: ev.matched_subquery || '',
+    });
 
     return `
       <div class="ref-card ${isHit ? 'highlight' : ''}" id="ref-item-${escapeHtml(ev.id)}">
@@ -422,7 +428,7 @@ function openRefDrawerForEvidence(evidenceList, focusId = null) {
           ${ev.page ? ` · 第 ${escapeHtml(ev.page)} 页` : ''}
           ${legalNote ? ` · ${escapeHtml(legalNote)}` : ''}
         </div>
-        <div class="ref-card-text">${escapeHtml(ev.text || '')}</div>
+        <div class="ref-card-text">${snippetHtml}</div>
         ${clickableUrl}
       </div>
     `;
@@ -488,7 +494,7 @@ function renderQaView() {
     return;
   }
 
-  let latestEvidence = [];
+  let latestContext = { evidence: [], query: '', answer: '' };
   const turnsHtml = sess.turns.map((turn, idx) => {
     const userHtml = `<div class="user-msg-row"><div class="user-bubble">${escapeHtml(turn.query)}</div></div>`;
     if (turn.loading) {
@@ -505,7 +511,12 @@ function renderQaView() {
     if (turn.compareData) {
       const bRes = turn.compareData.basic_rag;
       const mRes = turn.compareData.multi_agent;
-      latestEvidence = mRes?.evidence || bRes?.evidence || [];
+      const pickRes = mRes?.evidence?.length ? mRes : bRes;
+      latestContext = {
+        evidence: pickRes?.evidence || [],
+        query: turn.query || '',
+        answer: pickRes?.answer || '',
+      };
       return userHtml + `
         <div class="compare-grid">
           <div class="compare-col">${renderSingleAnswerBlock(bRes, `t${idx}-b`, '快速检索模式')}</div>
@@ -514,13 +525,17 @@ function renderQaView() {
       `;
     }
     const res = turn.result;
-    latestEvidence = res?.evidence || [];
+    latestContext = {
+      evidence: res?.evidence || [],
+      query: turn.query || '',
+      answer: res?.answer || '',
+    };
     return userHtml + renderSingleAnswerBlock(res, `t${idx}`);
   }).join('');
 
   inner.innerHTML = turnsHtml;
-  openRefBtn.hidden = latestEvidence.length === 0;
-  openRefBtn.textContent = `参考依据 (${latestEvidence.length})`;
+  openRefBtn.hidden = latestContext.evidence.length === 0;
+  openRefBtn.textContent = `参考依据 (${latestContext.evidence.length})`;
 
   // 绑定折叠分析过程
   inner.querySelectorAll('[data-toggle-turn]').forEach((btn) => {
@@ -531,22 +546,25 @@ function renderQaView() {
     });
   });
 
-  // 查找某个 turnKey 对应的结果对象
-  const resolveResultByTurnKey = (turnKey) => {
+  // 查找某个 turnKey 对应的结果与提问上下文
+  const resolveContextByTurnKey = (turnKey) => {
     const m = /^t(\d+)(?:-(b|m))?$/.exec(turnKey);
     if (!m) return null;
     const t = sess.turns[Number(m[1])];
     if (!t) return null;
-    if (m[2] === 'b') return t.compareData?.basic_rag;
-    if (m[2] === 'm') return t.compareData?.multi_agent;
-    return t.result;
+    if (m[2] === 'b') return { query: t.query || '', res: t.compareData?.basic_rag };
+    if (m[2] === 'm') return { query: t.query || '', res: t.compareData?.multi_agent };
+    return { query: t.query || '', res: t.result };
   };
 
   // 点击"查看参考依据"按钮
   inner.querySelectorAll('.open-refs-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const res = resolveResultByTurnKey(btn.dataset.turnRefs);
-      openRefDrawerForEvidence(res?.evidence || [], null);
+      const ctx = resolveContextByTurnKey(btn.dataset.turnRefs);
+      openRefDrawerForEvidence(ctx?.res?.evidence || [], null, {
+        query: ctx?.query || '',
+        answer: ctx?.res?.answer || '',
+      });
     });
   });
 
@@ -555,13 +573,16 @@ function renderQaView() {
     btn.addEventListener('click', () => {
       const cid = btn.dataset.citeId;
       const blockEl = btn.closest('[data-turn-block]');
-      const res = blockEl ? resolveResultByTurnKey(blockEl.dataset.turnBlock) : null;
+      const ctx = blockEl ? resolveContextByTurnKey(blockEl.dataset.turnBlock) : null;
       if (cid.includes(':')) {
         const card = document.getElementById('tool-card-' + cid);
         if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
         return;
       }
-      openRefDrawerForEvidence(res?.evidence || latestEvidence, cid);
+      openRefDrawerForEvidence(ctx?.res?.evidence || latestContext.evidence, cid, {
+        query: ctx?.query || latestContext.query,
+        answer: ctx?.res?.answer || latestContext.answer,
+      });
     });
   });
 
@@ -691,8 +712,11 @@ export function initQaView({ getProvider }) {
   $('openRefBtn').addEventListener('click', () => {
     const sess = getActiveSession();
     const lastTurn = sess?.turns[sess.turns.length - 1];
-    const ev = lastTurn?.compareData?.multi_agent?.evidence || lastTurn?.result?.evidence || [];
-    openRefDrawerForEvidence(ev, null);
+    const res = lastTurn?.compareData?.multi_agent || lastTurn?.compareData?.basic_rag || lastTurn?.result;
+    openRefDrawerForEvidence(res?.evidence || [], null, {
+      query: lastTurn?.query || '',
+      answer: res?.answer || '',
+    });
   });
 
   document.querySelectorAll('#modeSwitch button').forEach((btn) => {
