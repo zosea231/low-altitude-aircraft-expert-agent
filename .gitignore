@@ -1,0 +1,33 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Model weights & large binary artifacts
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Local vector database & raw large inbox documents
+data/lancedb/
+data/index/
+data/inbox/
+data/raw/
+
+# Logs, caches, build artifacts & release bundles
+logs/
+dist/
+out/reports/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db

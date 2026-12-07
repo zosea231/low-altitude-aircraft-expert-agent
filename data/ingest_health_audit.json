@@ -1,0 +1,1286 @@
+{
+  "generated_at": "2026-12-06T14:42:42+00:00",
+  "counts": {
+    "accepted_files": 73,
+    "rejected_fragments": 1,
+    "rejected_corrupt_or_empty": 0,
+    "rejected_scan_no_text": 1,
+    "isolated_duplicates": 4,
+    "skipped_blank_forms": 1,
+    "blacklisted_sources": 162
+  },
+  "rejected_fragments": [
+    {
+      "file": "Urban air mobility A... and comparative.pdf.wxdownload",
+      "reason": "registry_reject_fragment"
+    }
+  ],
+  "rejected_corrupt_or_empty": [],
+  "rejected_scan_no_text": [
+    {
+      "file": "Review of designs an...es of hybrid and.pdf",
+      "reason": "registry_reject_zero_text_scan"
+    }
+  ],
+  "isolated_duplicates": [
+    {
+      "file": "Electric Power Syste...c Aircraft  A Review.pdf",
+      "duplicate_of": "PAPER_EN_2020_Ashkan_Barzkar_et_al_Electric_Power_Systems_in_More_and_All_Electric_Aircraf.pdf",
+      "match_type": "sha256"
+    },
+    {
+      "file": "machines-09-00197.pdf",
+      "duplicate_of": "PAPER_EN_2021_Fourlas_A_Survey_on_Fault_Diagnosis_and_Fault_Tolerant_Control.pdf",
+      "match_type": "sha256"
+    },
+    {
+      "file": "sensors-15-18666-v2.pdf",
+      "duplicate_of": "PAPER_EN_2015_Di_Sante_Fibre_Optic_Sensors_for_Structural_Health_Monitoring.pdf",
+      "match_type": "doi:10.3390/s150818666"
+    },
+    {
+      "file": "Survey of Important ...mmunication Networks.pdf",
+      "duplicate_of": "PAPER_EN_2015_Lav_Gupta_et_al_Survey_of_Important_Issues_in_UAV_Communication_Network.pdf",
+      "match_type": "doi:10.1109/comst.2015.2495297"
+    }
+  ],
+  "skipped_blank_forms": [
+    {
+      "file": "SC-21-006_AE200-100_专用条件编制说明.docx",
+      "reason": "CAAC Form AAC-267 blank feedback table skipped per RT-R3-P2-02"
+    }
+  ],
+  "blacklisted_sources": [
+    {
+      "file": "https://ardupilot.org/copter/index.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/USB-IDs.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/ap-peripheral-landing-page.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/apmcopter-programming-libraries.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-beaglebone-black-on-linux.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-bebop-2.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-bebop-on-linux.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-erle-brain-2.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-erle-brain.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-navio2-on-rpi3.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-mission-planner.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-linux.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-mac.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows-cygwin.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows-eclipse.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows10_new.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows11.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-the-code.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/can-bus.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/code-editing-tools-and-ides.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-appendix.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-commercial-support.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-contact-us.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-donation.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-downloads_advanced_user_tools.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-downloads_developer_tools.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-downloads_firmware.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-history-of-ardupilot.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-lua-scripts.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-oem-customizations.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-offline.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-partners.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-training-centers.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-wiki_editing_guide.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/companion-computers.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/custom-build-server.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/debugging.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/dev-conference.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/editing-the-code-with-atom.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/editing-the-code-with-vscode.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/events.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/gcs-resources.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-branch.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-clone.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-fork.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-install.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-interactive-rebase.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-rebase.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-submodules.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/gsoc.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/how-the-team-works.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/learning-ardupilot-introduction.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/learning-the-ardupilot-codebase.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/license-gplv3.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/mavlink-commands.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/mavproxy-developer-gcs.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/opendroneid.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/porting.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/pre-built-binaries.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/ready-to-fly-rtf-vehicle-developer-information.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/ros1.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/security-landing-page.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/simulation-2.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/support_proxy.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/user-alerts-developer.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/where-to-get-the-code.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/wiki-offline-copies.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/index.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/plane/index.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/copter/index.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/acadamic-works.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/ap-peripheral-landing-page.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-beaglebone-black-on-linux.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-bebop-2.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-bebop-on-linux.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-erle-brain-2.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-erle-brain.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-for-navio2-on-rpi3.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-linux.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows-cygwin.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows-eclipse.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows10_new.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows11.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/can-bus.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-acknowledgments.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-commercial-support.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-contact-us.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-downloads_advanced_user_tools.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-downloads_firmware.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-history-of-ardupilot.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-lua-scripts.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-oem-customizations.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-stores.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-team.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-training-centers.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/editing-the-code-with-atom.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-install.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-interactive-rebase.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-rebase.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/git-submodules.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/opendroneid.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/porting.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/pre-built-binaries.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/ros1.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/ros2.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/simulation-2.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/trademark.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/user-alerts-developer.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/where-to-get-the-code.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/wiki-offline-copies.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/index.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/plane/index.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/ap-peripheral-landing-page.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/apmcopter-programming-libraries.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-downloads_developer_tools.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-history-of-ardupilot.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/common-oem-customizations.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/porting.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/simulation-2.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/guide/xml_schema.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/mavgen_python/howto_requestmessages.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/messages/AVSSUAS.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/messages/common.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/messages/development.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/messages/loweheiser.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/messages/marsh.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/messages/minimal.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/services/arm_authorization.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/services/battery.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/services/component_metadata.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/services/manual_control.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-of-a-water-rocket/",
+      "reason": "non_uav_rocket_page"
+    },
+    {
+      "file": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gimbal/",
+      "reason": "non_uav_rocket_page"
+    },
+    {
+      "file": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/liquid-rocket-engine/",
+      "reason": "non_uav_rocket_page"
+    },
+    {
+      "file": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/model-rocket-engine-designation/",
+      "reason": "non_uav_rocket_page"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows10_new.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/building-setup-windows11.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/learning-ardupilot-introduction.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/learning-the-ardupilot-codebase.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/user-alerts-developer.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/guide/routing.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/guide/serialization.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/guide/xml_schema.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/mavgen_c/",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/mavgen_c/message_signing_c.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/mavgen_cpp/",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/services/camera_def.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/services/ftp.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/services/parameter_ext.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/learning-ardupilot-introduction.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/user-alerts-developer.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/guide/serialization.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/guide/xml_schema.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/mavgen_c/message_signing_c.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/learning-ardupilot-introduction.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/user-alerts-developer.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://mavlink.io/en/guide/serialization.html",
+      "reason": "noisy_legacy_mavlink_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/user-alerts-developer.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "https://ardupilot.org/dev/docs/user-alerts-developer.html",
+      "reason": "noisy_legacy_ardupilot_excluded"
+    },
+    {
+      "file": "SRC00553.pdf",
+      "reason": "out_of_scope_blacklisted_pdf"
+    }
+  ],
+  "accepted_files": [
+    {
+      "file": "AC-92-AA-2024-02_中型无人机适航标准试行.pdf",
+      "sha256": "91c1b0fcb0e2252c",
+      "pages": 58,
+      "avg_chars_per_page": 503.6,
+      "doi": "",
+      "title": "中型民用无人驾驶航空器系统适航标准及符合性指导材料（试行）"
+    },
+    {
+      "file": "AP-21-AA-2022-71_适航审定管理程序.pdf",
+      "sha256": "b864a64f54307bc1",
+      "pages": 127,
+      "avg_chars_per_page": 500.4,
+      "doi": "",
+      "title": "民用无人驾驶航空器系统适航审定管理程序"
+    },
+    {
+      "file": "SC-21-002_EH216-S_专用条件.pdf",
+      "sha256": "112fb121a721c169",
+      "pages": 32,
+      "avg_chars_per_page": 1025.4,
+      "doi": "",
+      "title": "亿航EH216-S型无人驾驶航空器系统专用条件"
+    },
+    {
+      "file": "SC-21-003_TP500_专用条件.pdf",
+      "sha256": "d22776ede73b4a42",
+      "pages": 28,
+      "avg_chars_per_page": 931.1,
+      "doi": "",
+      "title": "TP500型无人驾驶航空器系统专用条件"
+    },
+    {
+      "file": "SC-21-004_V2000CG_专用条件.pdf",
+      "sha256": "ef7966018aa330ff",
+      "pages": 32,
+      "avg_chars_per_page": 765.1,
+      "doi": "",
+      "title": "V2000CG型无人驾驶航空器系统专用条件"
+    },
+    {
+      "file": "SC-21-006_AE200-100_专用条件征求意见稿.docx",
+      "kind": "docx",
+      "lines": 683
+    },
+    {
+      "file": "NASA_2018_Johnson_Silva_VTOL_Concept_Vehicles.pdf",
+      "sha256": "26058c665a98281b",
+      "pages": 15,
+      "avg_chars_per_page": 3032.0,
+      "doi": "",
+      "title": "Johnson&Silva ARF2018"
+    },
+    {
+      "file": "NASA_2021_UAM_Engineering_Development_20210026170.pdf",
+      "sha256": "0540515b508e1d7d",
+      "pages": 33,
+      "avg_chars_per_page": 3005.5,
+      "doi": "10.1017/aer.2021.92",
+      "title": "NASA concept vehicles and the engineering of advanced"
+    },
+    {
+      "file": "STD_EASA_SC-VTOL-01_Small_Category_VTOL.pdf",
+      "sha256": "c7e89a0b60006048",
+      "pages": 31,
+      "avg_chars_per_page": 2046.4,
+      "doi": "",
+      "title": "Special Condition for Small-Category VTOL Aircraft (SC-VTOL-01)"
+    },
+    {
+      "file": "STD_GB_42590-2023_民用无人驾驶航空器系统安全要求.pdf",
+      "sha256": "5db9cff92c1764d5",
+      "pages": 38,
+      "avg_chars_per_page": 720.9,
+      "doi": "",
+      "title": "民用无人驾驶航空器系统安全要求"
+    },
+    {
+      "file": "STD_GB_46750-2025_民用无人驾驶航空器系统运行识别规范.pdf",
+      "sha256": "1861ac3ca8a32122",
+      "pages": 31,
+      "avg_chars_per_page": 660.1,
+      "doi": "",
+      "title": "民用无人驾驶航空器系统运行识别规范"
+    },
+    {
+      "file": "STD_GB_46761-2025_民用无人驾驶航空器实名登记和激活要求.pdf",
+      "sha256": "164889a723b35625",
+      "pages": 23,
+      "avg_chars_per_page": 674.5,
+      "doi": "",
+      "title": "民用无人驾驶航空器实名登记和激活要求"
+    },
+    {
+      "file": "STD_GBT_38058-2019_民用多旋翼无人机系统试验方法.pdf",
+      "sha256": "cd3d5d5bdb06a88b",
+      "pages": 32,
+      "avg_chars_per_page": 757.9,
+      "doi": "",
+      "title": "民用多旋翼无人机系统试验方法"
+    },
+    {
+      "file": "STD_GBT_38930-2020_民用轻小型无人机系统抗风性要求及试验方法.pdf",
+      "sha256": "b516bfe82031b0b9",
+      "pages": 12,
+      "avg_chars_per_page": 703.1,
+      "doi": "",
+      "title": "民用轻小型无人机系统抗风性要求及试验方法"
+    },
+    {
+      "file": "STD_GBT_38997-2020_轻小型多旋翼无人机飞行控制与导航系统通用要求.pdf",
+      "sha256": "e746801eae3a7676",
+      "pages": 15,
+      "avg_chars_per_page": 695.0,
+      "doi": "",
+      "title": "轻小型多旋翼无人机飞行控制与导航系统通用要求"
+    },
+    {
+      "file": "STD_GBT_44717-2024_民用无人机可靠性飞行试验要求与方法.pdf",
+      "sha256": "fbc996444bd6e5f5",
+      "pages": 15,
+      "avg_chars_per_page": 488.9,
+      "doi": "",
+      "title": "民用无人机可靠性飞行试验要求与方法"
+    },
+    {
+      "file": "STD_GBT_46460-2025_无人驾驶航空器用锂离子电池和电池组规范.pdf",
+      "sha256": "bf0f5bbacf78b7b0",
+      "pages": 27,
+      "avg_chars_per_page": 577.1,
+      "doi": "",
+      "title": "无人驾驶航空器用锂离子电池和电池组规范"
+    },
+    {
+      "file": "STD_HB_8566-2019_多旋翼无人机系统通用要求.pdf",
+      "sha256": "5eac340398cf4561",
+      "pages": 26,
+      "avg_chars_per_page": 953.3,
+      "doi": "",
+      "title": "多旋翼无人机系统通用要求"
+    },
+    {
+      "file": "STD_MHT_1069-2018_无人驾驶航空器系统作业飞行技术规范.pdf",
+      "sha256": "6bad2d0bf41d0bdb",
+      "pages": 23,
+      "avg_chars_per_page": 746.0,
+      "doi": "",
+      "title": "无人驾驶航空器系统作业飞行技术规范"
+    },
+    {
+      "file": "STD_MHT_6126-2022_城市场景物流电动多旋翼无人驾驶航空器系统技术要求.pdf",
+      "sha256": "b3cd494bcd27b296",
+      "pages": 9,
+      "avg_chars_per_page": 673.2,
+      "doi": "",
+      "title": "城市场景物流电动多旋翼无人驾驶航空器（轻小型）系统技术要求"
+    },
+    {
+      "file": "POL_AC-21-AA-2026-44_限用类无人驾驶航空器系统适航标准.pdf",
+      "sha256": "f2d3a4bead82af31",
+      "pages": 42,
+      "avg_chars_per_page": 474.9,
+      "doi": "",
+      "title": "限用类无人驾驶航空器系统适航标准"
+    },
+    {
+      "file": "POL_AC-92-AA-2024-01_民用无人驾驶航空器系统适航安全评定指南.pdf",
+      "sha256": "dd5f5c2210c17a10",
+      "pages": 71,
+      "avg_chars_per_page": 518.2,
+      "doi": "",
+      "title": "民用无人驾驶航空器系统适航安全评定指南"
+    },
+    {
+      "file": "POL_MIIT-2024-52_通用航空装备创新应用实施方案2024-2030.pdf",
+      "sha256": "9a627fd5ba8e190c",
+      "pages": 9,
+      "avg_chars_per_page": 575.1,
+      "doi": "",
+      "title": "通用航空装备创新应用实施方案（2024—2030年）"
+    },
+    {
+      "file": "POL_SC-21-001_CH-4B固定翼无人机系统专用条件.pdf",
+      "sha256": "719d22a8e05466d3",
+      "pages": 21,
+      "avg_chars_per_page": 516.3,
+      "doi": "",
+      "title": "CH-4B固定翼无人机系统大兴安岭运行场景适航要求专用条件"
+    },
+    {
+      "file": "REG_CCAR-21-R5_民用航空产品和零部件合格审定规定.pdf",
+      "sha256": "51b8f078c64d4375",
+      "pages": 107,
+      "avg_chars_per_page": 457.1,
+      "doi": "",
+      "title": "民用航空产品和零部件合格审定规定（第五次修订）"
+    },
+    {
+      "file": "PAPER_EN_2021_Ducard_Review_of_designs_and_flight_control_techniques_of_hybrid_and_convertible_VTOL_UAVs.pdf",
+      "sha256": "28fc14247eb52895",
+      "pages": 25,
+      "avg_chars_per_page": 6071.2,
+      "doi": "10.1016/j.ast.2021.107035",
+      "title": "Review of designs and flight control techniques of hybrid and convertible VTOL UAVs"
+    },
+    {
+      "file": "PAPER_ZH_2021_航空学报_分布式电推进飞机设计技术综述.pdf",
+      "sha256": "efb62e865555110b",
+      "pages": 17,
+      "avg_chars_per_page": 2305.1,
+      "doi": "10.7527/s1000-6893.2020.24037",
+      "title": "分布式电推进飞机设计技术综述"
+    },
+    {
+      "file": "PAPER_ZH_2024_航空学报_临近空间太阳能无人机增升减阻技术综述.pdf",
+      "sha256": "7eff78e35b627007",
+      "pages": 17,
+      "avg_chars_per_page": 2147.5,
+      "doi": "10.7527/s1000-6893.2023.29644",
+      "title": "临近空间太阳能无人机增升减阻技术综述"
+    },
+    {
+      "file": "PAPER_ZH_2024_航空学报_电动垂直起降飞行器的技术现状与发展.pdf",
+      "sha256": "fd312075e544a543",
+      "pages": 23,
+      "avg_chars_per_page": 2273.0,
+      "doi": "10.7527/s1000-6893.2023.29937",
+      "title": "电动垂直起降飞行器的技术现状与发展"
+    },
+    {
+      "file": "PAPER_ZH_2025_力学学报_纤维增强复合材料疲劳性能评估与损伤机制研究进展.pdf",
+      "sha256": "72834c01a1f5b6bf",
+      "pages": 20,
+      "avg_chars_per_page": 2677.6,
+      "doi": "10.6052/0459-1879-25-400",
+      "title": "纤维增强复合材料疲劳性能评估与损伤机制研究进展"
+    },
+    {
+      "file": "PAPER_ZH_2025_航空学报_电动垂直起降飞行器电驱系统研究进展综述.pdf",
+      "sha256": "85d7defae2d58bf5",
+      "pages": 32,
+      "avg_chars_per_page": 2182.0,
+      "doi": "10.7527/s1000-6893.2025.32000",
+      "title": "电动垂直起降飞行器电驱系统研究进展综述"
+    },
+    {
+      "file": "PAPER_ZH_2025_航空工程进展_无人机动力布局与桨机气动耦合效应研究综述.pdf",
+      "sha256": "9d29a62030b39266",
+      "pages": 16,
+      "avg_chars_per_page": 2300.1,
+      "doi": "10.16615/j.cnki.1674-8190.2025.06.01",
+      "title": "无人机动力布局与桨机气动耦合效应研究综述"
+    },
+    {
+      "file": "PAPER_ZH_2025_航空工程进展_无人机轻量化材料结构制造融合进展与挑战.pdf",
+      "sha256": "bb9a66f7554e33af",
+      "pages": 13,
+      "avg_chars_per_page": 2543.8,
+      "doi": "",
+      "title": "无人机轻量化：材料—结构—制造融合进展与挑战"
+    },
+    {
+      "file": "PAT_CN105620727B_一种低噪声无人机旋翼螺旋桨.pdf",
+      "sha256": "31fd3cd07601f8f6",
+      "pages": 8,
+      "avg_chars_per_page": 725.0,
+      "doi": "",
+      "title": "一种低噪声无人机旋翼/螺旋桨"
+    },
+    {
+      "file": "PAT_CN106394856B_一种复合翼无人机.pdf",
+      "sha256": "dedadcb26d16fd22",
+      "pages": 15,
+      "avg_chars_per_page": 774.0,
+      "doi": "",
+      "title": "一种复合翼无人机"
+    },
+    {
+      "file": "PAT_CN108190000B_碳纤维复合材料无人机多墙式机翼.pdf",
+      "sha256": "d6b004236f49b8ca",
+      "pages": 5,
+      "avg_chars_per_page": 477.0,
+      "doi": "",
+      "title": "碳纤维复合材料无人机多墙式机翼"
+    },
+    {
+      "file": "PAT_CN110589018B_一种无人机系统安全能力等级检验及围栏管理系统及方法.pdf",
+      "sha256": "f5d6bd18cbdc7ea4",
+      "pages": 17,
+      "avg_chars_per_page": 985.6,
+      "doi": "",
+      "title": "一种无人机系统安全能力等级检验及围栏管理系统及方法"
+    },
+    {
+      "file": "PAT_CN111470032B_一种气动复合控制的无尾飞翼布局无人机及其控制方法.pdf",
+      "sha256": "a7287ab466f6d6d7",
+      "pages": 8,
+      "avg_chars_per_page": 789.9,
+      "doi": "",
+      "title": "一种气动复合控制的无尾飞翼布局无人机及其控制方法"
+    },
+    {
+      "file": "PAT_CN112421071B_一种用于无人机燃料电池的散热系统.pdf",
+      "sha256": "b54e1a5009a45947",
+      "pages": 7,
+      "avg_chars_per_page": 730.4,
+      "doi": "",
+      "title": "一种用于无人机燃料电池的散热系统"
+    },
+    {
+      "file": "PAT_CN112520024B_一种倾转翼无人机.pdf",
+      "sha256": "4654559627e5390a",
+      "pages": 22,
+      "avg_chars_per_page": 680.3,
+      "doi": "",
+      "title": "一种倾转翼无人机"
+    },
+    {
+      "file": "PAT_CN115583363B_无人机电机和螺旋桨的组合测试方法装置及介质.pdf",
+      "sha256": "c84de117beb98c66",
+      "pages": 16,
+      "avg_chars_per_page": 1011.2,
+      "doi": "",
+      "title": "无人机电机和螺旋桨的组合测试方法、装置及介质"
+    },
+    {
+      "file": "PAT_CN115610680B_一种无人机故障检测及冗余控制方法及系统.pdf",
+      "sha256": "63aaa727b25313a9",
+      "pages": 15,
+      "avg_chars_per_page": 809.3,
+      "doi": "",
+      "title": "一种无人机故障检测及冗余控制方法及系统"
+    },
+    {
+      "file": "PAT_CN120066112B_一种考虑状态约束的倾转旋翼无人机过渡段固定时间控制方法.pdf",
+      "sha256": "17cf4a0c3fb4b094",
+      "pages": 29,
+      "avg_chars_per_page": 525.4,
+      "doi": "",
+      "title": "一种考虑状态约束的倾转旋翼无人机过渡段固定时间控制方法"
+    },
+    {
+      "file": "A Review on Vertical...rial Vehicles (UAVs).pdf",
+      "sha256": "5150e35ae6f947f4",
+      "pages": 27,
+      "avg_chars_per_page": 3122.3,
+      "doi": "10.1155/2022/1803638",
+      "title": "A Review on Vertical Take-Off and Landing (VTOL) Tilt-Rotor and Tilt Wing Unmanned Aerial Vehicles (UAVs)"
+    },
+    {
+      "file": "Aircraft Distributed...hnologies - A Review.pdf",
+      "sha256": "fdfffc5468261f00",
+      "pages": 24,
+      "avg_chars_per_page": 5568.3,
+      "doi": "10.1109/tte.2022.3197332",
+      "title": "Aircraft Distributed Electric Propulsion Technologies—A Review"
+    },
+    {
+      "file": "PAPER_EN_2020_Ashkan_Barzkar_et_al_Electric_Power_Systems_in_More_and_All_Electric_Aircraf.pdf",
+      "sha256": "aba198662c529164",
+      "pages": 19,
+      "avg_chars_per_page": 5699.4,
+      "doi": "10.1109/access.2020.3024168",
+      "title": "Electric Power Systems in More and All Electric Aircraft: A Review"
+    },
+    {
+      "file": "aerospace-07-00044-v2.pdf",
+      "sha256": "cbc5156fe6136dcf",
+      "pages": 69,
+      "avg_chars_per_page": 3823.7,
+      "doi": "10.3390/aerospace7040044",
+      "title": "A Review of Concepts, Benefits, and Challenges for Future Electrical Propulsion-Based Aircraft"
+    },
+    {
+      "file": "PAPER_EN_2015_Di_Sante_Fibre_Optic_Sensors_for_Structural_Health_Monitoring.pdf",
+      "sha256": "b65fe09bb990a18d",
+      "pages": 48,
+      "avg_chars_per_page": 3056.6,
+      "doi": "10.3390/s150818666",
+      "title": "Fibre Optic Sensors for Structural Health Monitoring of Aircraft Composite Structures: Recent Advances and Applications"
+    },
+    {
+      "file": "PAPER_EN_2020_Gemes_Structural_Health_Monitoring_for_Advanced_Composite_Structures.pdf",
+      "sha256": "144a270ed4c38cb9",
+      "pages": 15,
+      "avg_chars_per_page": 3396.4,
+      "doi": "10.3390/jcs4010013",
+      "title": "Structural Health Monitoring for Advanced Composite Structures: A Review"
+    },
+    {
+      "file": "PAPER_EN_2021_Graham_Wild_et_al_Need_for_Aerospace_Structural_Health_Monitoring_A_revie.pdf",
+      "sha256": "c1eababfeea7ee4c",
+      "pages": 16,
+      "avg_chars_per_page": 4797.5,
+      "doi": "10.36001/ijphm.2021.v12i3.2368",
+      "title": "Need for Aerospace Structural Health Monitoring: A review of aircraft fatigue accidents"
+    },
+    {
+      "file": "PAPER_EN_2021_Shashank_Sripad_et_al_A_review_of_safety_considerations_for_batteries_in_airc.pdf",
+      "sha256": "1f8502c11728c59b",
+      "pages": 8,
+      "avg_chars_per_page": 5746.4,
+      "doi": "10.1557/s43577-021-00097-1",
+      "title": "A review of safety considerations for batteries in aircraft with electric propulsion"
+    },
+    {
+      "file": "PAPER_EN_2021_Fourlas_A_Survey_on_Fault_Diagnosis_and_Fault_Tolerant_Control.pdf",
+      "sha256": "9d9d06cfbc52742f",
+      "pages": 34,
+      "avg_chars_per_page": 3331.9,
+      "doi": "10.3390/machines9090197",
+      "title": "A Survey on Fault Diagnosis and Fault-Tolerant Control Methods for Unmanned Aerial Vehicles"
+    },
+    {
+      "file": "PAPER_EN_2023_Chang_A_review_of_UAV_autonomous_navigation_in_GPS_denied_environments.pdf",
+      "sha256": "04eb5610feb58f02",
+      "pages": 23,
+      "avg_chars_per_page": 6260.3,
+      "doi": "10.1016/j.robot.2023.104533",
+      "title": "A review of UAV autonomous navigation in GPS-denied environments"
+    },
+    {
+      "file": "PAPER_EN_2015_Lav_Gupta_et_al_Survey_of_Important_Issues_in_UAV_Communication_Network.pdf",
+      "sha256": "2daa8f787acf641d",
+      "pages": 32,
+      "avg_chars_per_page": 6247.8,
+      "doi": "10.1109/comst.2015.2495297",
+      "title": "Survey of Important Issues in UAV Communication Networks"
+    },
+    {
+      "file": "ARXIV_2002.07837_Quadrotor_INDI_Fault_Tolerant_Control.pdf",
+      "sha256": "95874a92fe51a238",
+      "pages": 15,
+      "avg_chars_per_page": 4345.7,
+      "doi": "10.1109/tro.2020.3010626",
+      "title": "Incremental Nonlinear Fault-Tolerant Control of a Quadrotor with Complete Loss of Two Opposing Rotors"
+    },
+    {
+      "file": "ARXIV_2008.01527_Electric_Aircraft_Battery_Degradation.pdf",
+      "sha256": "687050b9f9d7b34e",
+      "pages": 46,
+      "avg_chars_per_page": 1157.4,
+      "doi": "",
+      "title": "Universal Battery Performance and Degradation Model for Electric Aircraft"
+    },
+    {
+      "file": "ARXIV_2108.08520_Tilt_Quadrotor_Fault_Tolerant.pdf",
+      "sha256": "a14ff168abcc33fc",
+      "pages": 11,
+      "avg_chars_per_page": 3328.2,
+      "doi": "",
+      "title": "Quad-cone-rotor: A Novel Tilt Quadrotor with Severe-fault-tolerant Ability"
+    },
+    {
+      "file": "ARXIV_2202.13936_Rotor_Noise_Shielding_Wings.pdf",
+      "sha256": "67434acee238a3aa",
+      "pages": 16,
+      "avg_chars_per_page": 1548.9,
+      "doi": "",
+      "title": "Shielding of rotor noise by plates and wings"
+    },
+    {
+      "file": "ARXIV_2301.12316_QuadPlane_Wind_Tunnel_Aerodynamics.pdf",
+      "sha256": "d6f78847da09ff5c",
+      "pages": 38,
+      "avg_chars_per_page": 2027.8,
+      "doi": "",
+      "title": "Wind Tunnel Testing and Aerodynamic Characterization of a QuadPlane Uncrewed Aircraft System"
+    },
+    {
+      "file": "ARXIV_2303.03804_GNSS_Denied_Visual_Inertial_Navigation_UAV.pdf",
+      "sha256": "e3fcdc4aa8e440e2",
+      "pages": 27,
+      "avg_chars_per_page": 3482.9,
+      "doi": "",
+      "title": "Long Distance GNSS-Denied Visual Inertial Navigation for Autonomous Fixed Wing Unmanned Air Vehicles: SO(3) Manifold Filter based on Virtual Vision Sensor"
+    },
+    {
+      "file": "ARXIV_2304.14889_NASA_LiftPlusCruise_MDO.pdf",
+      "sha256": "e4f6f07a9d6f237c",
+      "pages": 21,
+      "avg_chars_per_page": 2272.0,
+      "doi": "",
+      "title": "Large-scale multidisciplinary design optimization of the NASA lift-plus-cruise concept using a novel aircraft design framework"
+    },
+    {
+      "file": "ARXIV_2307.16521_Load_Carrying_Battery_Pack_Thermo_Mech.pdf",
+      "sha256": "3064fdc636510e87",
+      "pages": 10,
+      "avg_chars_per_page": 2022.1,
+      "doi": "",
+      "title": "Thermo-mechanical level-set topology optimization of a load carrying battery pack for electric aircraft"
+    },
+    {
+      "file": "ARXIV_2309.10631_HorizonUAM_Multirotor_Powertrain_Sizing.pdf",
+      "sha256": "1fb77c88b9df63a8",
+      "pages": 38,
+      "avg_chars_per_page": 2783.7,
+      "doi": "",
+      "title": "Battery-Electric Powertrain System Design for the HorizonUAM Multirotor Air Taxi Concept"
+    },
+    {
+      "file": "ARXIV_2408.16494_Electric_Aircraft_Battery_Thermal_Model.pdf",
+      "sha256": "9c304cf66d2763e7",
+      "pages": 6,
+      "avg_chars_per_page": 5900.0,
+      "doi": "",
+      "title": "System-level thermal and electrical modeling of battery systems for electric aircraft design"
+    },
+    {
+      "file": "ARXIV_2412.18078_Future_Pathways_eVTOL_Optimization.pdf",
+      "sha256": "f520910c99ae4ee2",
+      "pages": 30,
+      "avg_chars_per_page": 4005.4,
+      "doi": "",
+      "title": "Future Pathways for eVTOLs: A Design Optimization Perspective"
+    },
+    {
+      "file": "ARXIV_2501.01577_Drone_Rotor_Aeroacoustic_Noise.pdf",
+      "sha256": "205838380c8cbd1b",
+      "pages": 22,
+      "avg_chars_per_page": 2454.5,
+      "doi": "",
+      "title": "Bioinspired Drone Rotors for Reduced Aeroacoustic Noise and Improved Efficiency"
+    },
+    {
+      "file": "ARXIV_2501.03964_eVTOL_Wing_Gust_Response.pdf",
+      "sha256": "3a96c02d70d61268",
+      "pages": 11,
+      "avg_chars_per_page": 2876.1,
+      "doi": "",
+      "title": "A comparative study of uncertainty quantification methods in gust response analysis of a Lift-Plus-Cruise eVTOL aircraft wing"
+    },
+    {
+      "file": "ARXIV_2505.23372_Bend_Twist_Coupled_Composites_Wing.pdf",
+      "sha256": "bc274d33088bbe46",
+      "pages": 22,
+      "avg_chars_per_page": 2734.6,
+      "doi": "",
+      "title": "Lift augmentation by incorporating bend twist coupled composites in flapping wing"
+    },
+    {
+      "file": "ARXIV_2509.19051_Laminated_Composite_Beam_Damage.pdf",
+      "sha256": "7a14d6d84f6b2140",
+      "pages": 11,
+      "avg_chars_per_page": 2524.5,
+      "doi": "",
+      "title": "A failure mode dependent continuum damage model for laminated composites with optimized model parameters: Application to curved beams"
+    },
+    {
+      "file": "ARXIV_2604.16501_eVTOL_Propeller_Optimization.pdf",
+      "sha256": "d5c89b7d4a329df5",
+      "pages": 18,
+      "avg_chars_per_page": 2318.9,
+      "doi": "",
+      "title": "Design Optimization of eVTOL Propellers using a Viscous-Extension Discrete Vortex Method"
+    },
+    {
+      "file": "UAV Communication Networks Issues  A Review.pdf",
+      "sha256": "a24d8c3514e7215e",
+      "pages": 21,
+      "avg_chars_per_page": 4995.9,
+      "doi": "10.1007/s11831-020-09418-0",
+      "title": "UAV Communication Networks Issues: A Review"
+    },
+    {
+      "file": "SRC00552.pdf",
+      "sha256": "e251302ac8a59f11",
+      "pages": 20,
+      "avg_chars_per_page": 456.4,
+      "doi": "",
+      "title": "2026第十二届中国研究生未来飞行器创新大赛参赛指南"
+    },
+    {
+      "file": "SRC00554.pdf",
+      "sha256": "c2947349919c6926",
+      "pages": 8,
+      "avg_chars_per_page": 436.0,
+      "doi": "",
+      "title": "低空飞行器空地协同与行业应用挑战赛技术细则"
+    }
+  ]
+}

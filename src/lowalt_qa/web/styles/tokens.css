@@ -1,0 +1,66 @@
+:root {
+  color-scheme: light;
+  --bg-page: #f7f9fc;
+  --bg-card: #ffffff;
+  --bg-soft: #eef3f8;
+  --bg-hover: #e5edf6;
+  --border: #dce4ef;
+  --border-strong: #bcc9da;
+  --text-main: #132238;
+  --text-sub: #475972;
+  --text-muted: #708299;
+
+  --brand: #1362b8;
+  --brand-hover: #0e4e94;
+  --brand-soft: #eaf2fc;
+  --ok: #0e7c5b;
+  --ok-soft: #e6f6f0;
+  --warn: #b45309;
+  --warn-soft: #fef4e6;
+  --danger: #b91c1c;
+  --danger-soft: #fee8e8;
+
+  /* 中文白话权威等级配色 */
+  --auth-law-fg: #991b1b; --auth-law-bg: #fef2f2; --auth-law-bd: #fca5a5;
+  --auth-gb-fg: #9a3412; --auth-gb-bg: #fff7ed; --auth-gb-bd: #fdba74;
+  --auth-std-fg: #1e40af; --auth-std-bg: #eff6ff; --auth-std-bd: #93c5fd;
+  --auth-paper-fg: #0f766e; --auth-paper-bg: #f0fdfa; --auth-paper-bd: #5eead4;
+  --auth-ref-fg: #475569; --auth-ref-bg: #f1f5f9; --auth-ref-bd: #cbd5e1;
+
+  --shadow-sm: 0 1px 3px rgba(19, 34, 56, 0.06);
+  --shadow-md: 0 8px 24px rgba(19, 34, 56, 0.10);
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+  --font-num: "Cascadia Mono", "Consolas", "PingFang SC", monospace;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-page: #0f1520;
+  --bg-card: #161f2e;
+  --bg-soft: #1d283a;
+  --bg-hover: #25334a;
+  --border: #27354c;
+  --border-strong: #394d6e;
+  --text-main: #e8eef7;
+  --text-sub: #b0c0d6;
+  --text-muted: #7f93ad;
+
+  --brand: #4da3ff;
+  --brand-hover: #70b6ff;
+  --brand-soft: rgba(77, 163, 255, 0.15);
+  --ok: #34d399;
+  --ok-soft: rgba(52, 211, 153, 0.14);
+  --warn: #f59e0b;
+  --warn-soft: rgba(245, 158, 11, 0.15);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.15);
+
+  --auth-law-fg: #fca5a5; --auth-law-bg: rgba(185, 28, 28, 0.22); --auth-law-bd: rgba(248, 113, 113, 0.4);
+  --auth-gb-fg: #fdba74; --auth-gb-bg: rgba(154, 52, 18, 0.22); --auth-gb-bd: rgba(251, 146, 60, 0.4);
+  --auth-std-fg: #93c5fd; --auth-std-bg: rgba(30, 64, 175, 0.24); --auth-std-bd: rgba(96, 165, 250, 0.4);
+  --auth-paper-fg: #5eead4; --auth-paper-bg: rgba(15, 118, 110, 0.22); --auth-paper-bd: rgba(45, 212, 191, 0.4);
+  --auth-ref-fg: #cbd5e1; --auth-ref-bg: rgba(71, 85, 105, 0.26); --auth-ref-bd: rgba(148, 163, 184, 0.35);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.5);
+}

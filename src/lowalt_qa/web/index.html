@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>低空飞行器设计助手</title>
+  <link rel="stylesheet" href="/static/styles/tokens.css">
+  <link rel="stylesheet" href="/static/styles/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L3 7l9 5 9-5-9-5z"/>
+          <path d="M3 17l9 5 9-5"/>
+          <path d="M3 12l9 5 9-5"/>
+        </svg>
+      </div>
+      <span>低空飞行器设计助手</span>
+    </div>
+
+    <nav class="nav-pills" role="tablist">
+      <button type="button" class="nav-pill" role="tab" aria-selected="true" data-view="qa">智能问答</button>
+      <button type="button" class="nav-pill" role="tab" aria-selected="false" data-view="calc">常用计算</button>
+      <button type="button" class="nav-pill" role="tab" aria-selected="false" data-view="eval">效果评测</button>
+    </nav>
+
+    <div class="top-actions">
+      <button type="button" class="icon-btn" id="settingsBtn" title="模型与连接设置">
+        <span class="status-dot" id="serviceDot" aria-hidden="true"></span>
+        <span>⚙ 模型设置</span>
+      </button>
+      <button type="button" class="icon-btn" id="themeBtn" title="切换浅色或深色主题">◐</button>
+
+      <div class="settings-popover" id="settingsPopover" hidden>
+        <div class="settings-title">回答引擎设置</div>
+        <div class="settings-status" id="settingsStatusText">正在检测连接状态…</div>
+        <div class="settings-field">
+          <label for="engineSel">运行方式</label>
+          <select id="engineSel">
+            <option value="local">本地离线模型（保护隐私，无需联网）</option>
+            <option value="deepseek">云端在线模型（需填写服务密钥）</option>
+          </select>
+        </div>
+        <div id="cloudFields" hidden>
+          <div class="settings-field">
+            <label for="cloudModelSel">云端模型档位</label>
+            <select id="cloudModelSel">
+              <option value="deepseek-chat">通用标准模式（响应更快）</option>
+              <option value="deepseek-reasoner">深度思考模式（适合复杂推理）</option>
+            </select>
+          </div>
+          <div class="settings-field">
+            <label for="cloudKeyInput">服务密钥（仅保存在当前服务内存中）</label>
+            <input id="cloudKeyInput" type="password" placeholder="如已在后台配置可留空">
+          </div>
+        </div>
+        <div class="settings-actions">
+          <button type="button" class="btn-primary" id="saveSettingsBtn">应用设置</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="view" id="view-qa">
+    <div class="chat-layout">
+      <aside class="history-rail" id="historyRail">
+        <button type="button" class="new-chat-btn" id="newChatBtn">+ 新建对话</button>
+        <div class="history-label">最近对话</div>
+        <div class="history-list" id="historyList"></div>
+      </aside>
+
+      <main class="chat-main">
+        <div class="chat-subbar">
+          <button type="button" class="icon-btn btn-sm" id="toggleHistoryBtn">☰ 历史对话</button>
+          <div class="subbar-note" id="subbarStatus">正在连接知识资料库…</div>
+          <button type="button" class="icon-btn btn-sm" id="openRefBtn" hidden>参考依据 (0)</button>
+        </div>
+
+        <div class="chat-scroll" id="chatScroll">
+          <div class="chat-inner" id="chatInner"></div>
+        </div>
+
+        <div class="composer-wrap">
+          <div class="composer-box">
+            <textarea id="questionInput" placeholder="例如：120kg 物流无人机要办什么适航证？或帮我算一下四旋翼悬停功率…"></textarea>
+            <div class="composer-bar">
+              <div class="mode-switch" id="modeSwitch" title="切换回答方式">
+                <button type="button" data-mode="multi_agent" class="active">深度专家（推荐）</button>
+                <button type="button" data-mode="basic_rag">快速检索</button>
+                <button type="button" data-mode="compare">同题对比</button>
+              </div>
+              <div class="composer-right">
+                <span class="busy-hint" id="busyHint"></span>
+                <button type="button" class="btn-primary" id="askBtn">发送提问</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <aside class="ref-drawer" id="refDrawer" aria-label="参考依据">
+        <div class="ref-head">
+          <div>
+            <div class="ref-head-title">参考依据</div>
+            <div class="ref-head-sub" id="refDrawerSub">点击正文角标可快速定位</div>
+          </div>
+          <button type="button" class="icon-btn btn-sm" id="closeRefBtn">✕ 关闭</button>
+        </div>
+        <div class="ref-body" id="refDrawerBody"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="view" id="view-calc" hidden>
+    <div class="page-container">
+      <div class="calc-shell">
+        <aside>
+          <div class="calc-side-label">选择常用设计计算</div>
+          <div id="toolNav"></div>
+        </aside>
+        <div class="card" id="calcPanel"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-eval" hidden>
+    <div class="page-container" id="evalRoot"></div>
+  </section>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
